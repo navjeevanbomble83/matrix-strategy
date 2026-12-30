@@ -1,12 +1,13 @@
 name: python_matrix
 on: push
 jobs:
-    build:
-      runs-on: ${{ matrix.os }}
-      strategy:
-        matrix:
-          os: [ubuntu-latest, macos-latest, windows-latest]
-          python-version: ['3.9', '3.10', '3.11', '3.12']
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python-version: ['3.9', '3.10', '3.11', '3.12']
+    steps:
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
